@@ -33,7 +33,7 @@ if (flutterVersionName == null) {
 }
 
 android {
-    namespace = "com.example.news_app"
+    namespace = "com.mhsfikom.newsreel"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -51,7 +51,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.example.news_app"
+        applicationId = "com.mhsfikom.newsreel"
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         
